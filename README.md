@@ -17,3 +17,5 @@ The public version contains aggregated analysis and source links. It excludes co
 ## Run locally
 
 Open `index.html` in a modern browser. No build or dependencies are required.
+
+The public page preserves the original **Data source · Google Sheets** panel and **Refresh from Google Sheets** button. Clicking the button explains that live refresh requires the authorized backend; it does not simulate a successful refresh or alter the snapshot.
